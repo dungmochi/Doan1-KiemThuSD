@@ -1,0 +1,9 @@
+# Chặn toàn bộ file rác và file biên dịch của ESP-IDF
+build/
+*/build/
+managed_components/
+*/managed_components/
+dependencies.lock
+*/dependencies.lock
+sdkconfig.old
+*/sdkconfig.old
